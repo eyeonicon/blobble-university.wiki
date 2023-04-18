@@ -1,6 +1,7 @@
 # Quick search
 * [Backed by bnUSD](#backed-by-bnUSD:-understanding-the-Unique-Mechanism-of-BST)
 * [UpOnly Taxing](# Blobble's UpOnly Transaction Taxing)
+* [Blobble Caretaking Revenue Share](#blobble-caretaking-revenue-share)
 
 # Backed by bnUSD: Understanding the Unique Mechanism of BST
 
