@@ -1,7 +1,9 @@
 # Quick search
-* [Backed by bnUSD](#backed-by-bnUSD:-understanding-the-Unique-Mechanism-of-BST)
-* [UpOnly Taxing](# Blobble's UpOnly Transaction Taxing)
+* [Backed by bnUSD](#backed-by-bnusd-understanding-the-unique-mechanism-of-bst)
+* [UpOnly Taxing](#blobbles-uponly-transaction-taxing)
 * [Blobble Caretaking Revenue Share](#blobble-caretaking-revenue-share)
+
+***
 
 # Backed by bnUSD: Understanding the Unique Mechanism of BST
 
@@ -19,6 +21,8 @@ There are multiple ways to obtain BST, including:
 - Owning a healthy Blobble unlocks BST rewards distribution, which provides a passive income stream in BST for users.
 - Voting for the Eye on ICON Validator Node makes users eligible for BST rewards distribution, providing another way to obtain BST.
 
+***
+
 # Blobble's UpOnly Transaction Taxing
 
 In the world of cryptocurrency, one of the key features of a successful token is its ability to maintain a strong and stable price. In order to achieve this, some tokens have implemented mechanisms such as transaction taxing. BST, the native token of Blobble, is no exception.
@@ -32,6 +36,8 @@ Another way that the BST contract keeps getting put to work is through the addit
 Overall, these mechanisms work together to create a fun and valuable token that rewards holders for their participation in the Blobble ecosystem. So the next time you mint or redeem BST, keep in mind that the transaction fee is helping to increase the token's value and appeal!
 
 Are you ready to be a part of the Blobble ecosystem and start earning BST? Visit the Blobble website at https://www.blobble.xyz/ to get started.
+
+***
 
 # Blobble Caretaking Revenue Share
 
@@ -52,6 +58,8 @@ There are multiple ways to obtain BST, including:
 - Minting BST with bnUSD at the Blobble Finance tab on Blobble.xyz.
 - Owning a healthy Blobble unlocks BST rewards distribution, which provides a passive income stream in BST for users.
 - Voting for the Eye on ICON Validator Node makes users eligible for BST rewards distribution.
+
+***
 
 # Blobble Sales Revenue Share
 
