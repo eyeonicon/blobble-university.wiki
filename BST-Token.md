@@ -1,5 +1,5 @@
 # Quick search
-* [Backed by bnUSD](# Backed by bnUSD: Understanding the Unique Mechanism of BST)
+* [Backed by bnUSD](#backed-by-bnUSD:-understanding-the-Unique-Mechanism-of-BST)
 * [UpOnly Taxing](# Blobble's UpOnly Transaction Taxing)
 
 # Backed by bnUSD: Understanding the Unique Mechanism of BST
