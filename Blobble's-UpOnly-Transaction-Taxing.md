@@ -1,5 +1,3 @@
-# Blobble's UpOnly Transaction Taxing
-
 In the world of cryptocurrency, one of the key features of a successful token is its ability to maintain a strong and stable price. In order to achieve this, some tokens have implemented mechanisms such as transaction taxing. BST, the native token of Blobble, is no exception.
 
 When minting or redeeming BST, users are subject to a 5% transaction fee. This fee is designed to ensure that the price of BST continues to rise incrementally over time, a concept known as UpOnly. 
