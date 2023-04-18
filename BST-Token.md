@@ -1,3 +1,7 @@
+# Quick search
+* [Backed by bnUSD](# Backed by bnUSD: Understanding the Unique Mechanism of BST)
+* [UpOnly Taxing](# Blobble's UpOnly Transaction Taxing)
+
 # Backed by bnUSD: Understanding the Unique Mechanism of BST
 
 BST is a blockchain token that is backed by ICONs native bnUSD. But unlike traditional stablecoins, BST's price is designed to subtly trend upwards over time, providing an opportunity for users to benefit from both price appreciation and bnUSD's stability.
